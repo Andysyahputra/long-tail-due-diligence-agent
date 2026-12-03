@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long Tail Due-Diligence Agent — Solana Token Risk Memo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🔍 Long Tail Due-Diligence Agent</h1>
+  <p class="tagline">Paste a Solana token mint. The agent reads CoinGecko + GeckoTerminal market data
+  and the mint account straight from Solana, then writes a risk memo where <b>every number shows its source</b>.</p>
+</header>
+
+<main>
+  <section class="card">
+    <label for="mint">Solana token mint address</label>
+    <div class="row">
+      <input id="mint" type="text" placeholder="e.g. JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN" spellcheck="false">
+      <button id="run">Run due diligence</button>
+    </div>
+    <div class="presets">
+      Try:
+      <button data-mint="JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN">JUP</button>
+      <button data-mint="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">BONK</button>
+      <button data-mint="EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm">WIF</button>
+      <button data-mint="So11111111111111111111111111111111111111112">wSOL</button>
+    </div>
+    <p id="status" class="status"></p>
+  </section>
+
+  <section id="result" class="hidden">
+    <div class="card verdict">
+      <div>
+        <h2 id="v-title">—</h2>
+        <p id="v-links" class="small"></p>
+      </div>
+      <div class="scorebox">
+        <div id="v-score" class="score">–</div>
+        <div id="v-label" class="small">risk score / 100</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Score rubric (fixed &amp; published — same weights as the CLI agent)</h3>
+      <table id="rubric"><thead><tr><th>Component</th><th>Score</th><th>Evidence</th></tr></thead><tbody></tbody></table>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Key figures — source on every line</h3>
+        <ul id="figures" class="figures"></ul>
+      </div>
+      <div class="card">
+        <h3>Price — last 30 daily candles (top pool)</h3>
+        <canvas id="chart" width="520" height="180"></canvas>
+        <p class="small src" id="chart-src"></p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Top pools</h3>
+      <table id="pools"><thead><tr><th>Pool</th><th>DEX</th><th>Liquidity</th><th>24h volume</th><th>24h Δ</th><th>Created</th><th></th></tr></thead><tbody></tbody></table>
+    </div>
+
+    <div class="grid">
+      <div class="card"><h3>🚩 Red flags</h3><ul id="flags"></ul></div>
+      <div class="card"><h3>✅ Strengths</h3><ul id="strengths"></ul></div>
+    </div>
+
+    <div class="card">
+      <h3>Narrative</h3>
+      <p id="narrative"></p>
+      <p class="small">Not financial advice. Re-verify any figure in one click — each line names the exact public endpoint it came from.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Built for the Superteam Earn <b>Long Tail</b> hackathon (CoinGecko × Solana), AI Agents track — December 2026.<br>
+  Data provided by <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a> and
+  <a href="https://www.geckoterminal.com" target="_blank" rel="noopener">GeckoTerminal</a>.
+  On-chain data read directly from Solana mainnet via public RPC. Powered by CoinGecko.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

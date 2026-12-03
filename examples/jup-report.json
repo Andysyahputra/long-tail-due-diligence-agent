@@ -1,0 +1,503 @@
+{
+  "data": {
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "errors": [
+      "Solana RPC largest accounts (holder concentration unavailable): HTTP Error 429: Too Many Requests"
+    ],
+    "token": {
+      "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "name": "Jupiter",
+      "symbol": "JUP",
+      "decimals": 6,
+      "image_url": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
+      "coingecko_coin_id": "jupiter-exchange-solana",
+      "total_supply": "6861485400264019.0",
+      "normalized_total_supply": "6861485400.26402",
+      "price_usd": "0.2101898526",
+      "fdv_usd": "1442214604.98559",
+      "total_reserve_in_usd": "3219543.83978795012698276970390303326147735473267099293903826745150510273779689297234866691065",
+      "volume_usd": {
+        "h24": "4392983.35555631"
+      },
+      "market_cap_usd": "697697723.833619"
+    },
+    "info": {
+      "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "name": "Jupiter",
+      "symbol": "JUP",
+      "decimals": 6,
+      "image_url": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
+      "image": {
+        "thumb": "https://coin-images.coingecko.com/coins/images/34188/thumb/jup.png?1704266489",
+        "small": "https://coin-images.coingecko.com/coins/images/34188/small/jup.png?1704266489",
+        "large": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489"
+      },
+      "banner_image_url": "https://assets.geckoterminal.com/x3ybsmezxnrv9d4ughwmt4o38x5p",
+      "coingecko_coin_id": "jupiter-exchange-solana",
+      "websites": [],
+      "discord_url": "https://discord.com/invite/jup",
+      "farcaster_url": null,
+      "zora_url": null,
+      "telegram_handle": "jup_marketing",
+      "twitter_handle": "JupiterExchange",
+      "description": "\nJupiter is a cryptocurrency exchange platform on the Solana blockchain, offering features such as token swapping, limit orders, dollar-cost averaging, and a bridge for asset transfers to Solana. It provides users with tools to find the best trading prices and includes a beta version for perpetual futures trading. Jupiter finds the best price route for your swap by aggregating all the major liquidity sources on Solana.",
+      "gt_score": 89.6103896103896,
+      "gt_score_details": {
+        "pool": 85.714,
+        "transaction": 100.0,
+        "creation": 100.0,
+        "info": 100.0,
+        "holders": 87.5
+      },
+      "gt_verified": true,
+      "categories": [
+        "Perpetuals Platforms"
+      ],
+      "gt_category_ids": [
+        "perpetuals-platforms"
+      ],
+      "holders": {
+        "count": 825214,
+        "distribution_percentage": {
+          "top_10": "64.6373",
+          "11_20": "6.4357",
+          "21_40": "5.633",
+          "rest": "23.294"
+        },
+        "last_updated": "2026-12-03T12:46:57Z"
+      },
+      "mint_authority": "no",
+      "freeze_authority": "no",
+      "is_honeypot": "unknown",
+      "is_nsfw": false,
+      "developer_address": "PKEzqpwi8GinpsKmUmFFsxhFRa751aZZfJkaN6UjDF2",
+      "developer_holding_percentage": "0.0"
+    },
+    "pools": [
+      {
+        "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+        "name": "JUP / SOL",
+        "dex": "meteora",
+        "created_at": "2024-03-19T03:11:43Z",
+        "reserve_usd": 1451049.7042,
+        "volume_24h": 1253093.40829499,
+        "price_change_24h": -12.91,
+        "txns_24h": {
+          "buys": 799,
+          "sells": 947,
+          "buyers": 191,
+          "sellers": 217,
+          "unique_traders": 297
+        }
+      },
+      {
+        "address": "C1MgLojNLWBKADvu9BHdtgzz1oZX4dZ5zGdGcgvvW8Wz",
+        "name": "JUP / SOL",
+        "dex": "orca",
+        "created_at": "2026-05-01T00:00:03Z",
+        "reserve_usd": 430065.147,
+        "volume_24h": 1254083.82218012,
+        "price_change_24h": -13.4,
+        "txns_24h": {
+          "buys": 7525,
+          "sells": 6764,
+          "buyers": 1116,
+          "sellers": 875,
+          "unique_traders": 1729
+        }
+      },
+      {
+        "address": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+        "name": "JUP / JitoSOL",
+        "dex": "meteora",
+        "created_at": "2024-03-19T03:11:43Z",
+        "reserve_usd": 315567.8576,
+        "volume_24h": 66602.265077502,
+        "price_change_24h": -12.52,
+        "txns_24h": {
+          "buys": 218,
+          "sells": 345,
+          "buyers": 81,
+          "sellers": 58,
+          "unique_traders": 113
+        }
+      },
+      {
+        "address": "HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL",
+        "name": "JUP / USDC",
+        "dex": "meteora",
+        "created_at": "2024-05-27T22:12:00Z",
+        "reserve_usd": 198667.8726,
+        "volume_24h": 259735.163696005,
+        "price_change_24h": -13.15,
+        "txns_24h": {
+          "buys": 441,
+          "sells": 591,
+          "buyers": 151,
+          "sellers": 160,
+          "unique_traders": 265
+        }
+      },
+      {
+        "address": "6cDtJkcJKFEsGDhptmgvy3XtbwyRqnW3GoGcmnwVzJ7U",
+        "name": "JUP / bSOL",
+        "dex": "meteora",
+        "created_at": "2024-03-19T03:11:43Z",
+        "reserve_usd": 166078.3311,
+        "volume_24h": 15281.7825702048,
+        "price_change_24h": -9.39,
+        "txns_24h": {
+          "buys": 60,
+          "sells": 150,
+          "buyers": 26,
+          "sellers": 23,
+          "unique_traders": 41
+        }
+      },
+      {
+        "address": "HdsFGjjY46twFKjqHqUyT2bnRS4XCo1HaExts5CSNprU",
+        "name": "JUP / SOL",
+        "dex": "meteora",
+        "created_at": "2024-04-24T11:12:00Z",
+        "reserve_usd": 165733.8505,
+        "volume_24h": 55357.4210265444,
+        "price_change_24h": -12.92,
+        "txns_24h": {
+          "buys": 238,
+          "sells": 273,
+          "buyers": 79,
+          "sellers": 102,
+          "unique_traders": 170
+        }
+      },
+      {
+        "address": "3xNGdc58axYtrJ64STQz5TrdQWVtWHLR888iRBbWZnEe",
+        "name": "MET / JUP",
+        "dex": "meteora",
+        "created_at": "2025-10-25T12:43:00Z",
+        "reserve_usd": 102736.9847,
+        "volume_24h": 21450.5540535133,
+        "price_change_24h": -12.64,
+        "txns_24h": {
+          "buys": 63,
+          "sells": 51,
+          "buyers": 23,
+          "sellers": 20,
+          "unique_traders": 38
+        }
+      },
+      {
+        "address": "AUgbdzNob9S8MiVHm4Qruqz3VsZGoqtMZnSzv45juDbL",
+        "name": "JUP / USDC",
+        "dex": "meteora",
+        "created_at": "2024-03-19T03:11:43Z",
+        "reserve_usd": 80560.6732,
+        "volume_24h": 4517.5896201124,
+        "price_change_24h": -11.1,
+        "txns_24h": {
+          "buys": 14,
+          "sells": 48,
+          "buyers": 11,
+          "sellers": 45,
+          "unique_traders": 55
+        }
+      },
+      {
+        "address": "Et6HnPjetV8AzmxNAfzKJ6ax5VM82ZB7phY465Ns5iZW",
+        "name": "JUP / USDC",
+        "dex": "zerofi",
+        "created_at": "2026-06-16T00:25:35Z",
+        "reserve_usd": 65503.8594,
+        "volume_24h": 624184.254426121,
+        "price_change_24h": -13.06,
+        "txns_24h": {
+          "buys": 3547,
+          "sells": 2072,
+          "buyers": 784,
+          "sellers": 510,
+          "unique_traders": 1198
+        }
+      },
+      {
+        "address": "BEsACCmWexHxALNXE66XWWm2U1BmK41p541uAPz8dKcA",
+        "name": "SHACK / JUP",
+        "dex": "meteora-damm-v2",
+        "created_at": "2025-07-21T19:43:03Z",
+        "reserve_usd": 49638.5258,
+        "volume_24h": 1734.3784239101,
+        "price_change_24h": -11.74,
+        "txns_24h": {
+          "buys": 17,
+          "sells": 71,
+          "buyers": 6,
+          "sellers": 23,
+          "unique_traders": 25
+        }
+      },
+      {
+        "address": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+        "name": "JUP / USDC",
+        "dex": "orca",
+        "created_at": "2026-05-01T00:00:03Z",
+        "reserve_usd": 48060.3557,
+        "volume_24h": 210937.027235634,
+        "price_change_24h": -13.22,
+        "txns_24h": {
+          "buys": 8605,
+          "sells": 8485,
+          "buyers": 1650,
+          "sellers": 1571,
+          "unique_traders": 2926
+        }
+      },
+      {
+        "address": "EZVkeboWeXygtq8LMyENHyXdF5wpYrtExRNH9UwB1qYw",
+        "name": "JUP / SOL 0.05%",
+        "dex": "raydium-clmm",
+        "created_at": "2024-02-08T02:04:35Z",
+        "reserve_usd": 36030.4135,
+        "volume_24h": 57202.4713243367,
+        "price_change_24h": -13.02,
+        "txns_24h": {
+          "buys": 2610,
+          "sells": 2610,
+          "buyers": 686,
+          "sellers": 740,
+          "unique_traders": 1249
+        }
+      },
+      {
+        "address": "3v2am7LrJD3Vc3XN6b6gH8whQqXbR3u2La3N4BdCzxu3",
+        "name": "JUP / PYTH 1%",
+        "dex": "raydium-clmm",
+        "created_at": "2024-02-08T02:04:35Z",
+        "reserve_usd": 31628.4521,
+        "volume_24h": 1084.4759106565,
+        "price_change_24h": -12.22,
+        "txns_24h": {
+          "buys": 107,
+          "sells": 123,
+          "buyers": 30,
+          "sellers": 34,
+          "unique_traders": 48
+        }
+      },
+      {
+        "address": "BdFK8v9bVSe9pSXSdGZfL4pzjRpeSyfrkePGiM1cZEdt",
+        "name": "JUPCAT / JUP",
+        "dex": "raydium",
+        "created_at": "2026-09-06T10:16:53Z",
+        "reserve_usd": 30915.9158,
+        "volume_24h": 4277.1852371572,
+        "price_change_24h": -12.76,
+        "txns_24h": {
+          "buys": 33,
+          "sells": 44,
+          "buyers": 26,
+          "sellers": 24,
+          "unique_traders": 43
+        }
+      },
+      {
+        "address": "EoFtFBgdBXzKeqZc5dtYGvnKicWEvfEZGTZQM9eFTJ6b",
+        "name": "MET / JUP",
+        "dex": "meteora",
+        "created_at": "2025-10-28T04:02:00Z",
+        "reserve_usd": 25103.6963,
+        "volume_24h": 28714.9824381774,
+        "price_change_24h": -13.18,
+        "txns_24h": {
+          "buys": 690,
+          "sells": 653,
+          "buyers": 114,
+          "sellers": 136,
+          "unique_traders": 196
+        }
+      },
+      {
+        "address": "BhQEFZCRnWKQ21LEt4DUby7fKynfmLVJcNjfHNqjEF61",
+        "name": "JUP / USDC",
+        "dex": "meteora",
+        "created_at": "2024-05-21T15:22:00Z",
+        "reserve_usd": 16542.6895,
+        "volume_24h": 401911.839622153,
+        "price_change_24h": -13.13,
+        "txns_24h": {
+          "buys": 1546,
+          "sells": 1957,
+          "buyers": 358,
+          "sellers": 372,
+          "unique_traders": 594
+        }
+      },
+      {
+        "address": "Eio6hAieGTAmKgfvbEfbnXke6o5kfEd74tqHm2Z9SFjf",
+        "name": "JUP / SOL",
+        "dex": "meteora",
+        "created_at": "2026-05-01T00:00:03Z",
+        "reserve_usd": 16249.5468,
+        "volume_24h": 82369.5089949443,
+        "price_change_24h": -12.95,
+        "txns_24h": {
+          "buys": 2262,
+          "sells": 2355,
+          "buyers": 497,
+          "sellers": 536,
+          "unique_traders": 895
+        }
+      },
+      {
+        "address": "9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+        "name": "JUP / RAY 0.25%",
+        "dex": "raydium-clmm",
+        "created_at": "2024-02-23T20:00:01Z",
+        "reserve_usd": 13975.9996,
+        "volume_24h": 10735.2491495546,
+        "price_change_24h": -13.0,
+        "txns_24h": {
+          "buys": 537,
+          "sells": 747,
+          "buyers": 144,
+          "sellers": 163,
+          "unique_traders": 251
+        }
+      },
+      {
+        "address": "7qt1qBnQ5CNNpMH1no6jYAzuyazP5QWXsUZB7dot5kga",
+        "name": "JUP / SOL",
+        "dex": "meteora",
+        "created_at": "2026-05-01T00:01:12Z",
+        "reserve_usd": 12156.7568,
+        "volume_24h": 10613.9299637761,
+        "price_change_24h": -12.86,
+        "txns_24h": {
+          "buys": 1381,
+          "sells": 1413,
+          "buyers": 407,
+          "sellers": 476,
+          "unique_traders": 797
+        }
+      },
+      {
+        "address": "6sT1fW2omQZxvUVnfrqSULdrauZ7tGDgdBcZcZF3Fu73",
+        "name": "USDC / JUP",
+        "dex": "meteora",
+        "created_at": "2024-07-06T18:03:51Z",
+        "reserve_usd": 7991.9181,
+        "volume_24h": 10860.1766910749,
+        "price_change_24h": -12.5,
+        "txns_24h": {
+          "buys": 83,
+          "sells": 129,
+          "buyers": 38,
+          "sellers": 56,
+          "unique_traders": 84
+        }
+      }
+    ],
+    "recent_trades": {
+      "count": 300,
+      "buys": 123,
+      "sells": 177,
+      "sample_volume_usd": 293009.9973873559,
+      "pool": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg"
+    },
+    "change_7d_pct": -11.252113807406872,
+    "ohlcv_days": 30,
+    "coingecko": {
+      "id": "jupiter-exchange-solana",
+      "name": "Jupiter",
+      "symbol": "JUP",
+      "market_cap_rank": 78,
+      "watchlist_users": 139008,
+      "sentiment_up_pct": 66.67,
+      "price_usd": 0.209971,
+      "market_cap_usd": 697814309,
+      "total_volume_usd": 45851656,
+      "change_24h_pct": -12.96747,
+      "change_7d_pct": -10.54472,
+      "ath_change_pct": -89.50153
+    },
+    "mint_account": {
+      "mint_authority_present": false,
+      "freeze_authority_present": false,
+      "supply_raw": 6861485400264019,
+      "decimals": 6,
+      "supply_ui": 6861485400.264019,
+      "owner_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+    },
+    "sources": {
+      "token": "GET https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "info": "GET https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/info",
+      "pools": "GET https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools",
+      "trades": "GET https://api.geckoterminal.com/api/v2/networks/solana/pools/C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg/trades",
+      "ohlcv": "GET https://api.geckoterminal.com/api/v2/networks/solana/pools/C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg/ohlcv/day",
+      "coingecko": "GET https://api.coingecko.com/api/v3/coins/solana/contract/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "mint_account": "Solana RPC getAccountInfo(JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN) via https://api.mainnet-beta.solana.com"
+    },
+    "generated_at": "2026-12-03T12:49:42.491488+00:00"
+  },
+  "score": {
+    "total": 81,
+    "verdict": "LOW RISK profile",
+    "parts": [
+      [
+        "Liquidity depth",
+        16,
+        20,
+        "$3,264,259 total reserve, top pools"
+      ],
+      [
+        "Pool diversification",
+        7,
+        10,
+        "largest pool holds 44.5% of liquidity"
+      ],
+      [
+        "Pool age",
+        10,
+        10,
+        "largest pool is 989 days old"
+      ],
+      [
+        "Market size",
+        10,
+        10,
+        "market cap $697,697,724"
+      ],
+      [
+        "Holder concentration",
+        7,
+        15,
+        "unavailable from public RPC (rate limit) \u2014 half credit, flagged"
+      ],
+      [
+        "Authority safety",
+        15,
+        15,
+        "mint authority revoked (no new supply can be minted); freeze authority revoked (issuer cannot freeze your tokens)"
+      ],
+      [
+        "Momentum sanity",
+        7,
+        10,
+        "24h price change -12.9%"
+      ],
+      [
+        "GT Score",
+        9,
+        10,
+        "GeckoTerminal score 89.6/100"
+      ]
+    ],
+    "flags": [
+      "Holder concentration could not be verified (public Solana RPC rate-limits getTokenLargestAccounts) \u2014 treat distribution as UNKNOWN, not safe."
+    ],
+    "strengths": [
+      "Deep liquidity: $3,264,259 pooled across the top pools.",
+      "Mint authority is revoked on-chain \u2014 supply cannot be inflated by the issuer.",
+      "Freeze authority is revoked on-chain \u2014 the issuer cannot freeze holder balances."
+    ],
+    "total_liquidity": 3264258.5503000002
+  }
+}
