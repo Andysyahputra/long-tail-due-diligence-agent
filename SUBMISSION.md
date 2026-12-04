@@ -8,8 +8,8 @@
 
 - **Project name:** Long Tail Due-Diligence Agent
 - **Live app link:** `<PASTE LIVE URL AFTER DEPLOYMENT>` (see checklist)
-- **GitHub repo:** https://github.com/Andysyahputra14/long-tail-due-diligence-agent
-  *(create the public repo under the Andysyahputra14 account — the
+- **GitHub repo:** https://github.com/Andysyahputra/long-tail-due-diligence-agent
+  *(create the public repo under the Andysyahputra account — the
   Kyubiiiii76 account is shadow-flagged/invisible to logged-out visitors —
   and push this folder to it, unchanged)*
 - **Demo video:** `<PASTE VIDEO LINK AFTER RECORDING>` (script: DEMO_SCRIPT.md, ≤3 min)
@@ -55,7 +55,7 @@
       optional for the app to work — it only raises rate limits — but the
       listing's Builder Kit expects entrants to claim it).
 - [ ] **Boskuh:** create the public repo
-      `Andysyahputra14/long-tail-due-diligence-agent` on GitHub and push
+      `Andysyahputra/long-tail-due-diligence-agent` on GitHub and push
       this folder (Bolot can prepare the exact commands; the push must
       come from his account). Do NOT push `.env` — only `.env.example`
       is in the repo; no keys exist in this project.

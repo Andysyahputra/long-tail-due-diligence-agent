@@ -21,4 +21,4 @@ running (`python3 server.py`) and a terminal open in the project folder.
 - If a public-API rate limit hits mid-recording, wait 60 seconds and
   re-shoot that segment — do not fake a result.
 - End card (optional, 3s): project name + repo URL
-  https://github.com/Andysyahputra14/long-tail-due-diligence-agent
+  https://github.com/Andysyahputra/long-tail-due-diligence-agent

@@ -8,7 +8,7 @@ reader can re-verify any number in one click.
 
 Built for the [Superteam Earn "Long Tail" hackathon](https://superteam.fun/earn/hackathon/long-tail)
 (CoinGecko × Solana), **AI Agents track**. Repository:
-https://github.com/Andysyahputra14/long-tail-due-diligence-agent
+https://github.com/Andysyahputra/long-tail-due-diligence-agent
 
 ![Home](screenshots/01-home.png)
 ![JUP verdict](screenshots/02-jup-verdict.png)
