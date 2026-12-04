@@ -7,7 +7,7 @@
 ## Fields to paste into the submission form
 
 - **Project name:** Long Tail Due-Diligence Agent
-- **Live app link:** `<PASTE LIVE URL AFTER DEPLOYMENT>` (see checklist)
+- **Live app link:** https://andysyahputra.github.io/long-tail-due-diligence-agent/
 - **GitHub repo:** https://github.com/Andysyahputra/long-tail-due-diligence-agent
   *(create the public repo under the Andysyahputra account — the
   Kyubiiiii76 account is shadow-flagged/invisible to logged-out visitors —
@@ -59,7 +59,7 @@
       this folder (Bolot can prepare the exact commands; the push must
       come from his account). Do NOT push `.env` — only `.env.example`
       is in the repo; no keys exist in this project.
-- [ ] **Deploy the live app** (choose one): any static host (Vercel /
+- [x] **Deploy the live app** — DONE 2026-12-05 via GitHub Pages: https://andysyahputra.github.io/long-tail-due-diligence-agent/ (choose one): any static host (Vercel /
       Netlify / GitHub Pages) for `index.html`+`app.js`+`style.css`
       (browser calls the public APIs directly), or the same host plus
       `server.py`'s `/api/report` ported to a serverless function for
